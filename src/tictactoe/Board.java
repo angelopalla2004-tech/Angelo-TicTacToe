@@ -59,8 +59,6 @@ public class Board {
      */
     public Board(Board other) {
         cell=new int[SIZE];
-        int cell2 = 10;
-        int prova=10;
         for(int i=0; i<SIZE; i++)
             cell[i]=other.cell[i];
         next=other.next;
