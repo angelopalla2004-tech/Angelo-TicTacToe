@@ -10,5 +10,5 @@ package tictactoe;
  * @author angel
  */
 public class BrenchProva {
-    
+    private int prova=10;
 }
