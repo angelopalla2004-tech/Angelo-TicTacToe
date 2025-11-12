@@ -1,0 +1,229 @@
+\doxysection{tictactoe.\+Board Class Reference}
+\hypertarget{classtictactoe_1_1_board}{}\label{classtictactoe_1_1_board}\index{tictactoe.Board@{tictactoe.Board}}
+
+
+La scacchiera del gioco.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classtictactoe_1_1_board_a77780078ee7d8dcac34fab8bf718e2e1}{Board}} ()
+\begin{DoxyCompactList}\small\item\em Costruttore di default. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classtictactoe_1_1_board_aaba97077ce742e1e6a305e819b60a094}{Board}} (\mbox{\hyperlink{classtictactoe_1_1_board}{Board}} other)
+\begin{DoxyCompactList}\small\item\em Costruttore di copia. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_board_ad6851a501a8b6ee34f9e28bbad21b17c}{get\+Next\+Mark}} ()
+\begin{DoxyCompactList}\small\item\em Restituisce il mark del prossimo giocatore che deve muovere. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_board_afcadd449175aaadbcea0e345e0fc7fc4}{get\+Cell\+Content}} (int position)
+\begin{DoxyCompactList}\small\item\em Restituisce il contenuto di una cella. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classtictactoe_1_1_board_a97c9c99ca24a3d0a567c7b53af8a4ca4}{is\+Valid\+Move}} (int move)
+\begin{DoxyCompactList}\small\item\em Verifica se una mossa è valida. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classtictactoe_1_1_board_a1f2bc2b94565dfc2e511b99dcb7404fa}{apply\+Move}} (int move)
+\begin{DoxyCompactList}\small\item\em Modifica la scacchiera eseguendo una mossa. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classtictactoe_1_1_board_acbf3eab1104a4930d223187b7551f335}{is\+Ended}} ()
+\begin{DoxyCompactList}\small\item\em Verifica se la scacchiera indica che la partita è terminata. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_board_ad4f49501c7c1e19ce6f5198bd73aedaf}{get\+Winner}} ()
+\begin{DoxyCompactList}\small\item\em Restituisce il mark del vincitore se la partita è terminata. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{classtictactoe_1_1_board_ad7406e5048025e6b92a251fafc1ce44c}{get\+Opponent\+Mark}} (int mark)
+\begin{DoxyCompactList}\small\item\em Dato il mark di un giocatore, restituisce il mark del suo avversario. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classtictactoe_1_1_board_a070fb992f7b9b7b0367bc4cac67ac012}\label{classtictactoe_1_1_board_a070fb992f7b9b7b0367bc4cac67ac012} 
+static final int {\bfseries CELL\+\_\+\+NONE} =0
+\begin{DoxyCompactList}\small\item\em Costante usata per indicare che una cella è vuota. \end{DoxyCompactList}\item 
+\Hypertarget{classtictactoe_1_1_board_a28c1569ea27e4bb086ac5a9123902b11}\label{classtictactoe_1_1_board_a28c1569ea27e4bb086ac5a9123902b11} 
+static final int {\bfseries CELL\+\_\+X} =1
+\begin{DoxyCompactList}\small\item\em Costante usata per indicare che una cella contiene il mark X. \end{DoxyCompactList}\item 
+\Hypertarget{classtictactoe_1_1_board_a2b89d95a9b538da6ef2d6178e21f4d95}\label{classtictactoe_1_1_board_a2b89d95a9b538da6ef2d6178e21f4d95} 
+static final int {\bfseries CELL\+\_\+O} =2
+\begin{DoxyCompactList}\small\item\em Costante usata per indicare che una cella contiene il mark O. \end{DoxyCompactList}\item 
+\Hypertarget{classtictactoe_1_1_board_af240b8464e4cef74c432bb4df549e110}\label{classtictactoe_1_1_board_af240b8464e4cef74c432bb4df549e110} 
+static final int {\bfseries SIZE} =9
+\begin{DoxyCompactList}\small\item\em Dimensione della scacchiera (numero di celle) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+La scacchiera del gioco. 
+
+\begin{DoxyInvariant}{Invariant}
+Il numero di celle contenenti X è uguale al numero di celle contenenti O, oppure al numero di celle contenenti O più 1. 
+
+Se il numero di X è uguale al numero di O, il prossimo giocatore è il giocatore X; altrimenti il prossimo giocatore è O. 
+\end{DoxyInvariant}
+
+
+\label{doc-constructors}
+\Hypertarget{classtictactoe_1_1_board_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classtictactoe_1_1_board_a77780078ee7d8dcac34fab8bf718e2e1}\index{tictactoe.Board@{tictactoe.Board}!Board@{Board}}
+\index{Board@{Board}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{Board()}{Board()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_a77780078ee7d8dcac34fab8bf718e2e1} 
+tictactoe.\+Board.\+Board (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Costruttore di default. 
+
+\begin{DoxyPostcond}{Postcondition}
+La scacchiera è vuota. 
+\end{DoxyPostcond}
+\Hypertarget{classtictactoe_1_1_board_aaba97077ce742e1e6a305e819b60a094}\index{tictactoe.Board@{tictactoe.Board}!Board@{Board}}
+\index{Board@{Board}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{Board()}{Board()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_aaba97077ce742e1e6a305e819b60a094} 
+tictactoe.\+Board.\+Board (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classtictactoe_1_1_board}{Board}}}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Costruttore di copia. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em other} & La scacchiera da copiare \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPostcond}{Postcondition}
+La scacchiera creata è identica a other. 
+\end{DoxyPostcond}
+
+
+\label{doc-func-members}
+\Hypertarget{classtictactoe_1_1_board_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classtictactoe_1_1_board_a1f2bc2b94565dfc2e511b99dcb7404fa}\index{tictactoe.Board@{tictactoe.Board}!applyMove@{applyMove}}
+\index{applyMove@{applyMove}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{applyMove()}{applyMove()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_a1f2bc2b94565dfc2e511b99dcb7404fa} 
+void tictactoe.\+Board.\+apply\+Move (\begin{DoxyParamCaption}\item[{int}]{move}{}\end{DoxyParamCaption})}
+
+
+
+Modifica la scacchiera eseguendo una mossa. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em move} & mossa da eseguire, tra 0 e SIZE-\/1 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La mossa specificata è valida 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La cella corrispondente alla mossa è occupata dal giocatore che deve muovere. 
+
+Il prossimo giocatore che deve muovere è cambiato da X a O oppura da O a X. 
+
+Viene controllato se al termine della mossa la partita è finita (vedi \doxylink{classtictactoe_1_1_board_acbf3eab1104a4930d223187b7551f335}{is\+Ended}) e in tal caso chi è il vincitore (vedi \doxylink{classtictactoe_1_1_board_ad4f49501c7c1e19ce6f5198bd73aedaf}{get\+Winner}). 
+\end{DoxyPostcond}
+\Hypertarget{classtictactoe_1_1_board_afcadd449175aaadbcea0e345e0fc7fc4}\index{tictactoe.Board@{tictactoe.Board}!getCellContent@{getCellContent}}
+\index{getCellContent@{getCellContent}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{getCellContent()}{getCellContent()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_afcadd449175aaadbcea0e345e0fc7fc4} 
+int tictactoe.\+Board.\+get\+Cell\+Content (\begin{DoxyParamCaption}\item[{int}]{position}{}\end{DoxyParamCaption})}
+
+
+
+Restituisce il contenuto di una cella. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em position} & Posizione della cella, tra 0 e SIZE-\/1 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+CELL\+\_\+\+NONE, CELL\+\_\+X oppure CELL\+\_\+O. 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_board_ad6851a501a8b6ee34f9e28bbad21b17c}\index{tictactoe.Board@{tictactoe.Board}!getNextMark@{getNextMark}}
+\index{getNextMark@{getNextMark}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{getNextMark()}{getNextMark()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_ad6851a501a8b6ee34f9e28bbad21b17c} 
+int tictactoe.\+Board.\+get\+Next\+Mark (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Restituisce il mark del prossimo giocatore che deve muovere. 
+
+\begin{DoxyReturn}{Returns}
+La costante CELL\+\_\+X oppure CELL\+\_\+O. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+La partita non è terminata (vedi \doxylink{classtictactoe_1_1_board_acbf3eab1104a4930d223187b7551f335}{is\+Ended}) 
+\end{DoxyPrecond}
+\Hypertarget{classtictactoe_1_1_board_ad7406e5048025e6b92a251fafc1ce44c}\index{tictactoe.Board@{tictactoe.Board}!getOpponentMark@{getOpponentMark}}
+\index{getOpponentMark@{getOpponentMark}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{getOpponentMark()}{getOpponentMark()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_ad7406e5048025e6b92a251fafc1ce44c} 
+int tictactoe.\+Board.\+get\+Opponent\+Mark (\begin{DoxyParamCaption}\item[{int}]{mark}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Dato il mark di un giocatore, restituisce il mark del suo avversario. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em mark} & Il simbolo del giocatore. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Se mark è CELL\+\_\+X restituisce CELL\+\_\+O, e viceversa. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+mark è CELL\+\_\+X oppure CELL\+\_\+O 
+\end{DoxyPrecond}
+\Hypertarget{classtictactoe_1_1_board_ad4f49501c7c1e19ce6f5198bd73aedaf}\index{tictactoe.Board@{tictactoe.Board}!getWinner@{getWinner}}
+\index{getWinner@{getWinner}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{getWinner()}{getWinner()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_ad4f49501c7c1e19ce6f5198bd73aedaf} 
+int tictactoe.\+Board.\+get\+Winner (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Restituisce il mark del vincitore se la partita è terminata. 
+
+\begin{DoxyPrecond}{Precondition}
+La partita è terminata. 
+\end{DoxyPrecond}
+\begin{DoxyReturn}{Returns}
+CELL\+\_\+X o CELL\+\_\+O se uno dei due giocatori ha vinto; CELL\+\_\+\+NONE in caso di pareggio. 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_board_acbf3eab1104a4930d223187b7551f335}\index{tictactoe.Board@{tictactoe.Board}!isEnded@{isEnded}}
+\index{isEnded@{isEnded}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{isEnded()}{isEnded()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_acbf3eab1104a4930d223187b7551f335} 
+boolean tictactoe.\+Board.\+is\+Ended (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se la scacchiera indica che la partita è terminata. 
+
+\begin{DoxyReturn}{Returns}
+true se la partita è terminata 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_board_a97c9c99ca24a3d0a567c7b53af8a4ca4}\index{tictactoe.Board@{tictactoe.Board}!isValidMove@{isValidMove}}
+\index{isValidMove@{isValidMove}!tictactoe.Board@{tictactoe.Board}}
+\doxysubsubsection{\texorpdfstring{isValidMove()}{isValidMove()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_board_a97c9c99ca24a3d0a567c7b53af8a4ca4} 
+boolean tictactoe.\+Board.\+is\+Valid\+Move (\begin{DoxyParamCaption}\item[{int}]{move}{}\end{DoxyParamCaption})}
+
+
+
+Verifica se una mossa è valida. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em move} & mossa da verificare, tra 0 e SIZE-\/1 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true se la mossa è valida 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Board.\+java\end{DoxyCompactItemize}

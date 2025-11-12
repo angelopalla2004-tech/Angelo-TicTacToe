@@ -1,0 +1,136 @@
+\doxysection{tictactoe.\+User\+Interface Class Reference}
+\hypertarget{classtictactoe_1_1_user_interface}{}\label{classtictactoe_1_1_user_interface}\index{tictactoe.UserInterface@{tictactoe.UserInterface}}
+
+
+L\textquotesingle{}interfaccia utente.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classtictactoe_1_1_user_interface_a6356ccae11915b10cbdc25447d224a53}\label{classtictactoe_1_1_user_interface_a6356ccae11915b10cbdc25447d224a53} 
+{\bfseries User\+Interface} ()
+\begin{DoxyCompactList}\small\item\em Costruttore di default. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_user_interface_ad7ca0ec2a169510c5f5f0f35f1d43400}{ask\+Mark}} ()
+\begin{DoxyCompactList}\small\item\em Chiede all\textquotesingle{}utente con quale simbolo vuole giocare. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_user_interface_aea0645a608b1d01c5eef2456c1e27323}{ask\+Difficulty\+Level}} (int max\+Level)
+\begin{DoxyCompactList}\small\item\em Chiede all\textquotesingle{}utente il livello di difficoltà desiderato. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classtictactoe_1_1_user_interface_a3bbaf5335ec956e075a287682fbe30e0}{show\+Board}} (\mbox{\hyperlink{classtictactoe_1_1_board}{Board}} board)
+\begin{DoxyCompactList}\small\item\em Visualizza lo stato della scacchiera. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classtictactoe_1_1_user_interface_ab486710abc8e57fd310d6e0a141531f4}{show\+Result}} (String message)
+\begin{DoxyCompactList}\small\item\em Annuncia il risultato della partita. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classtictactoe_1_1_user_interface_a1c9a467106d863d8631c2300b88ead32}{ask\+Move}} (\mbox{\hyperlink{classtictactoe_1_1_board}{Board}} board)
+\begin{DoxyCompactList}\small\item\em Chiede all\textquotesingle{}utente la mossa scelta. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classtictactoe_1_1_user_interface_ad3c4d9db860180a2781ecae13571c077}{ask\+Play\+Again}} ()
+\begin{DoxyCompactList}\small\item\em Chiede all\textquotesingle{}utente se vuole giocare ancora. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+L\textquotesingle{}interfaccia utente. 
+
+\label{doc-func-members}
+\Hypertarget{classtictactoe_1_1_user_interface_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classtictactoe_1_1_user_interface_aea0645a608b1d01c5eef2456c1e27323}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!askDifficultyLevel@{askDifficultyLevel}}
+\index{askDifficultyLevel@{askDifficultyLevel}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{askDifficultyLevel()}{askDifficultyLevel()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_aea0645a608b1d01c5eef2456c1e27323} 
+int tictactoe.\+User\+Interface.\+ask\+Difficulty\+Level (\begin{DoxyParamCaption}\item[{int}]{max\+Level}{}\end{DoxyParamCaption})}
+
+
+
+Chiede all\textquotesingle{}utente il livello di difficoltà desiderato. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em max\+Level} & Il massimo livello di difficoltà (\texorpdfstring{$>$}{>}= 0) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Un valore compreso tra 0 e max\+Level (incluso). 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_user_interface_ad7ca0ec2a169510c5f5f0f35f1d43400}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!askMark@{askMark}}
+\index{askMark@{askMark}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{askMark()}{askMark()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_ad7ca0ec2a169510c5f5f0f35f1d43400} 
+int tictactoe.\+User\+Interface.\+ask\+Mark (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Chiede all\textquotesingle{}utente con quale simbolo vuole giocare. 
+
+\begin{DoxyReturn}{Returns}
+\doxylink{classtictactoe_1_1_board_a28c1569ea27e4bb086ac5a9123902b11}{Board.\+CELL\+\_\+X} oppure \doxylink{classtictactoe_1_1_board_a2b89d95a9b538da6ef2d6178e21f4d95}{Board.\+CELL\+\_\+O} 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_user_interface_a1c9a467106d863d8631c2300b88ead32}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!askMove@{askMove}}
+\index{askMove@{askMove}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{askMove()}{askMove()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_a1c9a467106d863d8631c2300b88ead32} 
+int tictactoe.\+User\+Interface.\+ask\+Move (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classtictactoe_1_1_board}{Board}}}]{board}{}\end{DoxyParamCaption})}
+
+
+
+Chiede all\textquotesingle{}utente la mossa scelta. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em board} & La scacchiera. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La partita non è finita (vedi Board\#is\+Finished). 
+\end{DoxyPrecond}
+\begin{DoxyReturn}{Returns}
+La mossa scelta, tra 0 e \doxylink{classtictactoe_1_1_board_af240b8464e4cef74c432bb4df549e110}{Board.\+SIZE}. 
+\end{DoxyReturn}
+\begin{DoxyPostcond}{Postcondition}
+La mossa restituita è valida (vedi \doxylink{classtictactoe_1_1_board_a97c9c99ca24a3d0a567c7b53af8a4ca4}{Board.\+is\+Valid\+Move}). 
+\end{DoxyPostcond}
+\Hypertarget{classtictactoe_1_1_user_interface_ad3c4d9db860180a2781ecae13571c077}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!askPlayAgain@{askPlayAgain}}
+\index{askPlayAgain@{askPlayAgain}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{askPlayAgain()}{askPlayAgain()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_ad3c4d9db860180a2781ecae13571c077} 
+boolean tictactoe.\+User\+Interface.\+ask\+Play\+Again (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Chiede all\textquotesingle{}utente se vuole giocare ancora. 
+
+\begin{DoxyReturn}{Returns}
+true se l\textquotesingle{}utente vuole giocare ancora 
+\end{DoxyReturn}
+\Hypertarget{classtictactoe_1_1_user_interface_a3bbaf5335ec956e075a287682fbe30e0}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!showBoard@{showBoard}}
+\index{showBoard@{showBoard}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{showBoard()}{showBoard()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_a3bbaf5335ec956e075a287682fbe30e0} 
+void tictactoe.\+User\+Interface.\+show\+Board (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classtictactoe_1_1_board}{Board}}}]{board}{}\end{DoxyParamCaption})}
+
+
+
+Visualizza lo stato della scacchiera. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em board} & La scacchiera. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classtictactoe_1_1_user_interface_ab486710abc8e57fd310d6e0a141531f4}\index{tictactoe.UserInterface@{tictactoe.UserInterface}!showResult@{showResult}}
+\index{showResult@{showResult}!tictactoe.UserInterface@{tictactoe.UserInterface}}
+\doxysubsubsection{\texorpdfstring{showResult()}{showResult()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_user_interface_ab486710abc8e57fd310d6e0a141531f4} 
+void tictactoe.\+User\+Interface.\+show\+Result (\begin{DoxyParamCaption}\item[{String}]{message}{}\end{DoxyParamCaption})}
+
+
+
+Annuncia il risultato della partita. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em message} & Messaggio da visualizzare, che descrive il risultato. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+User\+Interface.\+java\end{DoxyCompactItemize}

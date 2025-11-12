@@ -1,0 +1,119 @@
+\doxysection{tictactoe.\+Human\+Player Class Reference}
+\hypertarget{classtictactoe_1_1_human_player}{}\label{classtictactoe_1_1_human_player}\index{tictactoe.HumanPlayer@{tictactoe.HumanPlayer}}
+
+
+Il giocatore umano.  
+
+
+Inheritance diagram for tictactoe.\+Human\+Player\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classtictactoe_1_1_human_player}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classtictactoe_1_1_human_player_a1b93a97284f272e4004d4bc07b02a40a}{Human\+Player}} (int symbol, \mbox{\hyperlink{classtictactoe_1_1_user_interface}{User\+Interface}} user\+Interface)
+\begin{DoxyCompactList}\small\item\em Costruttore. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classtictactoe_1_1_human_player_a42ecd1fd900b5e75c39f3bd7841f7552}{notify\+Result}} (int winner)
+\begin{DoxyCompactList}\small\item\em Informa il giocatore umano dell\textquotesingle{}esito della partita. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classtictactoe_1_1_player}{tictactoe.\+Player}}}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classtictactoe_1_1_player_a9b1d4eeb39cf9e1ceab6ea982194e9f3}{get\+Mark}} ()
+\begin{DoxyCompactList}\small\item\em Restituisce il simbolo con cui è rappresentato il giocatore. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classtictactoe_1_1_player_aba416ee7419c4199357798c8c50766a3}{make\+Move}} (\mbox{\hyperlink{classtictactoe_1_1_board}{Board}} board)
+\begin{DoxyCompactList}\small\item\em Il giocatore sceglie ed esegue una mossa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classtictactoe_1_1_human_player_a0cffefa714583f2693a0f940b416cef0}{choose\+Move}} (\mbox{\hyperlink{classtictactoe_1_1_board}{Board}} board)
+\begin{DoxyCompactList}\small\item\em Sceglie la mossa del giocatore umano. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions inherited from \mbox{\hyperlink{classtictactoe_1_1_player}{tictactoe.\+Player}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classtictactoe_1_1_player_ae64a5df78fd8c6eb83ca55626e3ecc89}{Player}} (int mark)
+\begin{DoxyCompactList}\small\item\em Costruttore. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Il giocatore umano. 
+
+\label{doc-constructors}
+\Hypertarget{classtictactoe_1_1_human_player_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classtictactoe_1_1_human_player_a1b93a97284f272e4004d4bc07b02a40a}\index{tictactoe.HumanPlayer@{tictactoe.HumanPlayer}!HumanPlayer@{HumanPlayer}}
+\index{HumanPlayer@{HumanPlayer}!tictactoe.HumanPlayer@{tictactoe.HumanPlayer}}
+\doxysubsubsection{\texorpdfstring{HumanPlayer()}{HumanPlayer()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_human_player_a1b93a97284f272e4004d4bc07b02a40a} 
+tictactoe.\+Human\+Player.\+Human\+Player (\begin{DoxyParamCaption}\item[{int}]{symbol}{, }\item[{\mbox{\hyperlink{classtictactoe_1_1_user_interface}{User\+Interface}}}]{user\+Interface}{}\end{DoxyParamCaption})}
+
+
+
+Costruttore. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em symbol} & Simbolo con cui è rappresentato il giocatore; deve essere \doxylink{classtictactoe_1_1_board_a28c1569ea27e4bb086ac5a9123902b11}{Board.\+CELL\+\_\+X} oppure \doxylink{classtictactoe_1_1_board_a2b89d95a9b538da6ef2d6178e21f4d95}{Board.\+CELL\+\_\+O} \\
+\hline
+\mbox{\texttt{in}}  & {\em user\+Interface} & L\textquotesingle{}interfaccia utente \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{classtictactoe_1_1_human_player_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classtictactoe_1_1_human_player_a0cffefa714583f2693a0f940b416cef0}\index{tictactoe.HumanPlayer@{tictactoe.HumanPlayer}!chooseMove@{chooseMove}}
+\index{chooseMove@{chooseMove}!tictactoe.HumanPlayer@{tictactoe.HumanPlayer}}
+\doxysubsubsection{\texorpdfstring{chooseMove()}{chooseMove()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_human_player_a0cffefa714583f2693a0f940b416cef0} 
+int tictactoe.\+Human\+Player.\+choose\+Move (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classtictactoe_1_1_board}{Board}}}]{board}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Sceglie la mossa del giocatore umano. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em board} & La scacchiera corrente. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+La mossa scelta, tra 0 e \doxylink{classtictactoe_1_1_board_af240b8464e4cef74c432bb4df549e110}{Board.\+SIZE}. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+La scacchiera corrente non indica una partita terminata (vedi Board\#is\+Finished). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La mossa restituita è valida (vedi \doxylink{classtictactoe_1_1_board_a97c9c99ca24a3d0a567c7b53af8a4ca4}{Board.\+is\+Valid\+Move}). 
+\end{DoxyPostcond}
+
+
+Reimplemented from \mbox{\hyperlink{classtictactoe_1_1_player_a201569a35e5e09f1bafc202978036113}{tictactoe.\+Player}}.
+
+\Hypertarget{classtictactoe_1_1_human_player_a42ecd1fd900b5e75c39f3bd7841f7552}\index{tictactoe.HumanPlayer@{tictactoe.HumanPlayer}!notifyResult@{notifyResult}}
+\index{notifyResult@{notifyResult}!tictactoe.HumanPlayer@{tictactoe.HumanPlayer}}
+\doxysubsubsection{\texorpdfstring{notifyResult()}{notifyResult()}}
+{\footnotesize\ttfamily \label{classtictactoe_1_1_human_player_a42ecd1fd900b5e75c39f3bd7841f7552} 
+void tictactoe.\+Human\+Player.\+notify\+Result (\begin{DoxyParamCaption}\item[{int}]{winner}{}\end{DoxyParamCaption})}
+
+
+
+Informa il giocatore umano dell\textquotesingle{}esito della partita. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{in}}  & {\em winner} & Il simbolo del vincitore (\doxylink{classtictactoe_1_1_board_a28c1569ea27e4bb086ac5a9123902b11}{Board.\+CELL\+\_\+X} oppure \doxylink{classtictactoe_1_1_board_a2b89d95a9b538da6ef2d6178e21f4d95}{Board.\+CELL\+\_\+O}) in caso di vittoria; il valore \doxylink{classtictactoe_1_1_board_a070fb992f7b9b7b0367bc4cac67ac012}{Board.\+CELL\+\_\+\+NONE} in caso di pareggio. \\
+\hline
+\end{DoxyParams}
+
+
+Reimplemented from \mbox{\hyperlink{classtictactoe_1_1_player_a16d968a5995ef0348b421d8d721fdb90}{tictactoe.\+Player}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Human\+Player.\+java\end{DoxyCompactItemize}
