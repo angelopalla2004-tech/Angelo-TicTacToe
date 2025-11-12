@@ -5,11 +5,15 @@ package tictactoe;
  * @invariant
  * Il numero di celle contenenti X è uguale
  * al numero di celle contenenti O, oppure
+ * 
+ * 
+ * linea nuova di prova
+ * 
+ * 
+ * 
  * al numero di celle contenenti O più 1.
  * @invariant
  * Se il numero di X è uguale al numero di O,
- * il prossimo giocatore è il giocatore X;
- * altrimenti il prossimo giocatore è O.
  */
 public class Board {
     /**
